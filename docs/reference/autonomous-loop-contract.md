@@ -2,7 +2,7 @@
 title: Autonomous Loop Orchestrator Contract
 description: Machine-readable contract for orchestrators invoking bmad-build-auto, including invocation inputs, tickets.py interactions, plan frontmatter, exit states, deferred findings, and patch recovery.
 sidebar:
-  order: 9
+  order: 8
 ---
 
 This page specifies the exact machine contract between an external orchestrator (such as a loop script, CI job, or supervising AI session) and `bmad-build-auto`. For the human overview and practical workflow guidance, see [Autonomous Development Loops](../build/autonomous-development-loops.md).
